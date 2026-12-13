@@ -82,4 +82,6 @@ ssh iob@<host> "/opt/iobroker/iobroker restart iot.0"
 
 ## Сообщить об ошибке в ioBroker
 
-Правильное место для исправления — адаптер [`ioBroker/ioBroker.iot`](https://github.com/ioBroker/ioBroker.iot): в `_updateDevices()` нет проверки уникальности `context.id`. Если у вас воспроизводится — приложите лог с `[ALISA] DEDUPE` и список дублей.
+Правильное место для исправления — адаптер [`ioBroker/ioBroker.iot`](https://github.com/ioBroker/ioBroker.iot): в `_updateDevices()` нет проверки уникальности `context.id`.
+
+Соответствующая issue: [ioBroker/ioBroker.iot#1321](https://github.com/ioBroker/ioBroker.iot/issues/1321). Если у вас воспроизводится — приложите туда лог с `[ALISA] DEDUPE` и список дублей.
